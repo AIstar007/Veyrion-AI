@@ -1,0 +1,42 @@
+{
+  "environment": {
+    "rules": {
+      "correct": 7,
+      "total": 27,
+      "abstentions": 20,
+      "precision": 1.0,
+      "recall": 0.259
+    },
+    "model": {
+      "correct": 24,
+      "total": 27,
+      "abstentions": 3,
+      "precision": 1.0,
+      "recall": 0.889
+    }
+  },
+  "applicability": {
+    "version": {
+      "tp": 3,
+      "fp": 3,
+      "fn": 0,
+      "tn": 3,
+      "unknown_correct": 0,
+      "unknown_total": 3,
+      "precision": 0.5,
+      "recall": 1.0
+    },
+    "context": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6,
+      "unknown_correct": 3,
+      "unknown_total": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "replay_ms_median": 5.223,
+  "replay_ms_p95": 5.872
+}

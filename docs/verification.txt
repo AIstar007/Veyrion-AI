@@ -1,0 +1,45 @@
+VEYRION 0.2.0 verification · Linux · 19 December 2026
+Python 3.12.16
+v24.24.0
+TypeScript noEmit and esbuild production bundle passed. PostgreSQL 17.5. Provider tests use stubs.
+test_assistant (test_lab.Checks.test_assistant) ... ok
+test_bands (test_lab.Checks.test_bands) ... ok
+test_context (test_lab.Checks.test_context) ... ok
+test_evidence (test_lab.Checks.test_evidence) ... ok
+test_invalid_sbom (test_lab.Checks.test_invalid_sbom) ... ok
+test_priority (test_lab.Checks.test_priority) ... ok
+test_replay (test_lab.Checks.test_replay) ... ok
+test_size (test_lab.Checks.test_size) ... ok
+test_unknown (test_lab.Checks.test_unknown) ... ok
+test_graph_stability (test_lab.Scope.test_graph_stability) ... ok
+test_ingestion (test_lab.Scope.test_ingestion) ... ok
+test_boundaries (test_lab.Server.test_boundaries) ... 127.0.0.1 - - [19/Dec/2026 04:57:24] "POST /api/session HTTP/1.1" 200 -
+ok
+test_failed_feed (test_lab.Server.test_failed_feed) ... 127.0.0.1 - - [19/Dec/2026 04:57:24] "POST /api/session HTTP/1.1" 200 -
+ok
+test_overlays (test_lab.Server.test_overlays) ... 127.0.0.1 - - [19/Dec/2026 04:57:25] "POST /api/session HTTP/1.1" 200 -
+ok
+test_read_only (test_lab.Server.test_read_only) ... 127.0.0.1 - - [19/Dec/2026 04:57:25] "POST /api/session HTTP/1.1" 200 -
+ok
+test_review (test_lab.Server.test_review) ... 127.0.0.1 - - [19/Dec/2026 04:57:25] "POST /api/session HTTP/1.1" 200 -
+ok
+test_bad_evidence (test_v2.Assistant.test_bad_evidence) ... ok
+test_bad_model_fallback (test_v2.Assistant.test_bad_model_fallback) ... ok
+test_comparison (test_v2.Assistant.test_comparison) ... ok
+test_guard (test_v2.Assistant.test_guard) ... ok
+test_history (test_v2.Assistant.test_history) ... ok
+test_model_only_selects_permitted_fields (test_v2.Assistant.test_model_only_selects_permitted_fields) ... ok
+test_timeout (test_v2.Assistant.test_timeout) ... ok
+test_vendor (test_v2.Assistant.test_vendor) ... ok
+test_stored_aggregate (test_v2.Catalog.test_stored_aggregate) ... ok
+test_validation (test_v2.Catalog.test_validation) ... ok
+test_bedrock_contract (test_v2.ProviderContract.test_bedrock_contract) ... ok
+test_ollama_contract (test_v2.ProviderContract.test_ollama_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.475s
+
+OK
+PASS 138.0.7204.0 SQLite portable desktop, mobile, comparison, review, SBOM x2, catalog, audit, scope, recovery, export and viewer
+PASS 138.0.7204.0 SQLite FastAPI desktop, mobile, comparison, review, SBOM x2, catalog, audit, scope, recovery, export and viewer
+PASS 138.0.7204.0 PostgreSQL FastAPI desktop, mobile, comparison, review, SBOM x2, catalog, audit, scope, recovery, export and viewer

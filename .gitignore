@@ -1,0 +1,9 @@
+.env*
+*.sqlite*
+*.db
+*.zip
+*.py[cod]
+__pycache__/
+.venv/
+node_modules/
+.ruff_cache/

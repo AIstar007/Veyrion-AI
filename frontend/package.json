@@ -1,0 +1,19 @@
+{
+  "name": "veyrion-console",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && esbuild main.tsx --bundle --minify --legal-comments=inline --outfile=../web/ui.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.552.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.9.3"
+  }
+}
